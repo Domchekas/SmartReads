@@ -1,0 +1,42 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>SmartReads</title>
+  styles.css
+</head>
+<body>
+  <header>
+    <h1>SmartReads</h1>
+    <div id="user-controls" class="hidden">
+      <button id="btn-logout">Log out</button>
+    </div>
+  </header>
+
+  <!-- Login view -->
+  <section id="login-view">
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button id="btn-login">Log in</button>
+    <p><small>Use <b>admin</b> / <b>admin</b></small></p>
+  </section>
+
+  <!-- App view (hidden until login) -->
+  <main id="app" class="hidden">
+    <section id="search">
+      <input id="q" placeholder="Search books (title, author, or ISBN)">
+      <button id="btn-search">Search</button>
+       </section>
+
+    <section id="results"></section>
+
+    <section id="myshelf">
+      <h2>My shelf</h2>
+      <div id="shelf-list"></div>
+    </section>
+  </main>
+
+  app.js</script>
+</body>
